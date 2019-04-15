@@ -19,7 +19,7 @@ DTP调试分析
 1.	快速定位到 JDBCMySQLConnectionFactory类，然后在CreateConnection方法的第一行设置断点
 2.	在调试窗口中选择“Database Development” Perspective，默认左侧会打开“Data Source Explorer”，右键单击“database connections”，选择“new”，按照开启的向导建立一个mysql 连接，过程中需要用到mysql 驱动的jar包
 3.	连接建立好之后，会调用刚才我们设置的断点方法，代码窗口会变成调试状态。 
-https://github.com/KangZhiDong/DataToolsPlatform/blob/master/wiki/eclipse-start.png
+![](https://github.com/KangZhiDong/DataToolsPlatform/blob/master/wiki/eclipse-start.png)
 
 
 
