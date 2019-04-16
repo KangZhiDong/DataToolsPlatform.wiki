@@ -5,7 +5,7 @@ DTP调试分析
 1.	下载  eclipse.zip，用百度网盘  https://pan.baidu.com/s/1zp3ECWnKc4O1IKS-2TdMHQ ，提取码：a1zq   解压缩到本地目录
 2.	下载MySQL驱动，5.1版本，一般在maven仓库中有，或者 https://dev.mysql.com/get/Downloads/Connector-J/mysql-connector-java-5.1.47.zip
 3.	保证4g左右的内存空间
-4.      安装虚拟机VMware 15，打开XP虚拟机（找同事拷贝），方便查看DTP模型，如下图： 
+4.      安装虚拟机VMware 15，打开XP虚拟机，方便查看DTP模型，如下图： 
 ![](https://github.com/KangZhiDong/DataToolsPlatform/blob/master/wiki/model.png)
 
 
